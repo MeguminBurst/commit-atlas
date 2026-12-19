@@ -1,0 +1,7 @@
+node_modules/
+*.tgz
+atlas-demo.html
+commit-atlas.html
+coverage/
+.DS_Store
+*.log

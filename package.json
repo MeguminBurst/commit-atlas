@@ -1,0 +1,19 @@
+{
+  "name": "commit-atlas",
+  "version": "0.1.0",
+  "description": "Explore Git co-changes and build evidence-based review checklists offline.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "license": "MIT",
+  "bin": { "commit-atlas": "./bin/commit-atlas.js" },
+  "files": ["bin/", "src/", "ui/", "docs/", "README.md", "CONTRIBUTING.md", "LICENSE"],
+  "scripts": {
+    "test": "node scripts/suite.js",
+    "test:browser": "node scripts/browser.js",
+    "demo": "node bin/commit-atlas.js --demo --out atlas-demo.html --force",
+    "bench": "node scripts/bench.js",
+    "check": "node scripts/check.js",
+    "reproduce": "node scripts/reproduce.js"
+  },
+  "keywords": ["git", "co-change", "code-review", "visualization", "developer-tools"]
+}

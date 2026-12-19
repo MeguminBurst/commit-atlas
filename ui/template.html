@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-@@HASH@@'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+  <title>Commit Atlas · 文件关联地图</title>
+  <style>@@CSS@@</style>
+</head>
+<body>
+  <header class="mast">
+    <div class="frame head">
+      <div class="identity">
+        <svg class="brand" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="11" fill="#5846d9"/>
+          <path d="M10 24 17 10l9 10-16 4Z" stroke="#ece9ff" stroke-width="1.8" stroke-linejoin="round"/>
+          <circle cx="17" cy="10" r="3.5" fill="#fff"/><circle cx="10" cy="24" r="3.5" fill="#fff"/>
+          <circle cx="26" cy="20" r="3.5" fill="#adffee"/>
+        </svg>
+        <strong>Commit Atlas</strong>
+        <span class="repo" id="repo"></span>
+      </div>
+      <nav id="tabs" aria-label="主导航"></nav>
+      <button data-act="about" class="help" id="help"></button>
+    </div>
+  </header>
+  <main class="frame">
+    <div id="titleBar" class="titlebar"></div>
+    <div id="warnings"></div>
+    <div id="view"></div>
+    <footer id="foot"></footer>
+  </main>
+  <dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript>这个离线报告需要启用 JavaScript 才能显示关联和评审建议。</noscript>
+  <script id="payload" type="application/json">@@DATA@@</script>
+  <script type="module">@@APP@@</script>
+</body>
+</html>

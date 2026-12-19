@@ -1,0 +1,23 @@
+[
+  {
+    "repo": "vuejs/pinia",
+    "head": "f2077c78fa8825cb8a6e2e433c25783aedb91395",
+    "train": 387, "test": 97, "prompts": 260, "hits": 106, "baselineHits": 128,
+    "filledHits": 141, "baselineOnCovered": 93, "covered": 148, "cold": 47,
+    "singles": 29, "singleHints": 11, "filledSingleHints": 29, "suggested": 396, "filledSuggested": 780
+  },
+  {
+    "repo": "pallets/click",
+    "head": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+    "train": 347, "test": 87, "prompts": 382, "hits": 182, "baselineHits": 198,
+    "filledHits": 267, "baselineOnCovered": 116, "covered": 225, "cold": 79,
+    "singles": 18, "singleHints": 12, "filledSingleHints": 18, "suggested": 648, "filledSuggested": 1146
+  },
+  {
+    "repo": "sindresorhus/ky",
+    "head": "1feef4d0774c3704a5bf1e36f3c9f4e10367b72a",
+    "train": 380, "test": 96, "prompts": 441, "hits": 271, "baselineHits": 327,
+    "filledHits": 318, "baselineOnCovered": 280, "covered": 367, "cold": 56,
+    "singles": 8, "singleHints": 8, "filledSingleHints": 8, "suggested": 1093, "filledSuggested": 1323
+  }
+]
